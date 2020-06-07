@@ -1,1 +1,1 @@
-![](https://img.theqoo.net/img/wJxcp.jpg)
+![신뢰의아이콘](https://img.theqoo.net/img/wJxcp.jpg)
